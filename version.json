@@ -1,7 +1,7 @@
 {
-  "version_code": 44,
-  "version_name": "3.6.1",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.6.1.apk",
-  "size": 56525307,
-  "notes": "إصلاح جذري للمايك والسماعة عبر إضافة أندرويد أصلية بعزل دوشة وصدى هاردوير + كودك G.711 mu-law الواضح!"
+  "version_code": 45,
+  "version_name": "3.6.2",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.6.2.apk",
+  "size": 56526059,
+  "notes": "إصلاح خطأ SecurityException في التثبيت المباشر من داخل اللعبة على هواتف Xiaomi وAndroid 11+!"
 }
