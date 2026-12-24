@@ -1,7 +1,7 @@
 {
-  "version_code": 41,
-  "version_name": "3.5.0",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.5.0.apk",
-  "size": 54503657,
-  "notes": "وضع اللعب المحلي بدون نت (هوتسبوت / واي فاي، بنج 5-15ms) + سيرفر Cloudflare Workers المجاني + تقليص حجم الـ APK إلى 52 ميجا!"
+  "version_code": 42,
+  "version_name": "3.5.1",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.5.1.apk",
+  "size": 54503665,
+  "notes": "تفعيل سيرفر Cloudflare Workers + Durable Objects المخصّص للعبة (بدون زحمة MQTT) + وضع اللعب المحلي بدون نت (هوتسبوت / واي فاي) + حجم 52 ميجا!"
 }
