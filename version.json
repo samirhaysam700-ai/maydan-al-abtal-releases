@@ -1,7 +1,7 @@
 {
-  "version_code": 38,
-  "version_name": "3.2.0",
-  "size": 54608657,
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.2.0.apk",
-  "notes": "تحسين جذري للتحدث الصوتي أونلاين: إصلاح إذن المايك على الأندرويد قبل بدء التسجيل، قناة VoiceOut معززة لتسمع صاحبك بوضوح وسط أصوات القتال، شريط مايك وسماعة في اللوبي وأزرار أكبر داخل المباراة، بجانب P2P UDP المنخفض البنج ومنظور الشمال للطرفين!"
+  "version_code": 39,
+  "version_name": "3.3.0",
+  "size": 147366049,
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.3.0.apk",
+  "notes": "تثبيت مباشر للتحديثات من داخل اللعبة (FileProvider + MaydanInstaller بدون كروم أو إعادة تحميل!)، قراءة الإصدار الحقيقي من الأندرويد، تحدث صوتي محسّن مع إذن المايك وأزرار اللوبي، P2P UDP منخفض البنج، ومنظور الشمال للطرفين!"
 }
