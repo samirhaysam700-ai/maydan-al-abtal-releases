@@ -1,7 +1,7 @@
 {
-  "version_code": 39,
-  "version_name": "3.3.0",
-  "size": 147366049,
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.3.0.apk",
-  "notes": "تثبيت مباشر للتحديثات من داخل اللعبة (FileProvider + MaydanInstaller بدون كروم أو إعادة تحميل!)، قراءة الإصدار الحقيقي من الأندرويد، تحدث صوتي محسّن مع إذن المايك وأزرار اللوبي، P2P UDP منخفض البنج، ومنظور الشمال للطرفين!"
+  "version_code": 40,
+  "version_name": "3.4.0",
+  "size": 147371593,
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.4.0.apk",
+  "notes": "إصلاح كامل لنظام الأصدقاء والدعوات (أرقام عربية + إعادة إرسال + ACK + قبول/رفض + إضافة تلقائية)، تصميم قوائم Obsidian & Gold ثلاثي الأبعاد متطور، تثبيت مباشر للتحديث من داخل اللعبة بدون كروم (MaydanInstallerPlugin)، قراءة الإصدار الحقيقي من الأندرويد، تحدث صوتي محسّن، وبنج منخفض P2P UDP!"
 }
