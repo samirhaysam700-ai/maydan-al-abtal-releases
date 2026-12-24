@@ -1,7 +1,7 @@
 {
-  "version_code": 43,
-  "version_name": "3.6.0",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.6.0.apk",
-  "size": 56521111,
-  "notes": "إصلاح المايك والسماعة على الأندرويد + مؤشر صوت حي + أيقونة لعبة جديدة + أيقونات واضحة وتصميم جميل لصفحة البداية واللوبي!"
+  "version_code": 44,
+  "version_name": "3.6.1",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.6.1.apk",
+  "size": 56525307,
+  "notes": "إصلاح جذري للمايك والسماعة عبر إضافة أندرويد أصلية بعزل دوشة وصدى هاردوير + كودك G.711 mu-law الواضح!"
 }
