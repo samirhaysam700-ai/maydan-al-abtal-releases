@@ -1,7 +1,7 @@
 {
-  "version_code": 36,
-  "version_name": "3.0.0",
-  "size": 54588177,
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.0.0.apk",
-  "notes": "إعادة هيكلة كاملة للأونلاين: بحث سريع (Matchmaking)، نظام ACK موثوق، التحقق من الضربات من طرف المدافع بدون دبل-دمج أو تذبذب في شريط الصحة، حركة ناعمة بالـ Dead-Reckoning، قياس البنج الحي (ms)، مهلة فصل تلقائي، موافقة الطرفين على إعادة القتال، ومزامنة الرصاص والنجوم والصوت!"
+  "version_code": 37,
+  "version_name": "3.1.0",
+  "size": 54604561,
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.1.0.apk",
+  "notes": "تحسين جذري للبنج: اتصال P2P UDP مباشر (STUN + LAN)، ريلي HiveMQ TLS TCP مع TCP_NODELAY كبديل تلقائي، باكيتات ثنائية 22 بايت (أصغر 11× من JSON)، فحص شبكة 60Hz، ومنظور كل لاعب دايماً على الشمال!"
 }
