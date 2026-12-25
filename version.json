@@ -1,7 +1,7 @@
 {
-  "version_code": 45,
-  "version_name": "3.6.2",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.6.2.apk",
-  "size": 56526059,
-  "notes": "إصلاح خطأ SecurityException في التثبيت المباشر من داخل اللعبة على هواتف Xiaomi وAndroid 11+!"
+  "version_code": 46,
+  "version_name": "3.7.0",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.7.0.apk",
+  "size": 56550174,
+  "notes": "طاقة ضوئية بدل الدماء + حركة أثناء الضرب + عملات وتحدي رهان مع الأصدقاء + متجر شراء وتطوير الأسلحة Lv.1 إلى Lv.5!"
 }
