@@ -1,7 +1,7 @@
 {
-  "version_code": 49,
-  "version_name": "3.9.0",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.9.0.apk",
-  "size": 57394826,
-  "notes": "إعادة هيكلة كاملة للـ 5 شاشات بأسلوب باتل رويال (PUBG Mobile / Apex): اللوبي الرئيسي بكروت جانبية شفافة، تجهيز العتاد بوسط مفتوح للشخصيات ومعاينة الساحات وإحصائيات السلاح، الزعماء بخلفية تكتيكية، الإعدادات بتبويبات وأيقونات، وشاشة الأونلاين بكروت صور الساحات الثلاثة + تحديث عبر المتصفح!"
+  "version_code": 50,
+  "version_name": "4.0.0",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.0.0.apk",
+  "size": 62714807,
+  "notes": "نقلة الجرافيك والأنيميشن الكبرى v4.0.0: شخصيات 3D حقيقية متحركة (5 موديلات KayKit بـ 76 أنيميشن ناعم مع حمل أسلحة المتجر المطوّرة في اليد مباشرة) + إضاءة سينمائية ACES Filmic وHDR Glow/Bloom وضباب وRim Light وظلال 2048px ناعمة و2x MSAA + ذيل ضربات طاقي 3D متوهج!"
 }
