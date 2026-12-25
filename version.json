@@ -1,7 +1,7 @@
 {
-  "version_code": 47,
-  "version_name": "3.8.0",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.8.0.apk",
-  "size": 56581374,
-  "notes": "تحديث شكل اللعبة والقوائم بالكامل بتصميم سايبر فرعوني احترافي (القائمة الرئيسية، اللوبي بأيقونات الأسلحة، 5 بطاقات عمودية لطور الزعماء، الإعدادات، والمتجر) + كل مميزات v3.7.0 (طاقة ضوئية بدل الدماء، حركة أثناء الضرب، العملات والرهان وتطوير الأسلحة Lv.1–Lv.5)!"
+  "version_code": 48,
+  "version_name": "3.8.1",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v3.8.1.apk",
+  "size": 56581842,
+  "notes": "تحديث عبر المتصفح بضغطة واحدة مع زر نسخ الرابط + إصلاح صلاحية التثبيت REQUEST_INSTALL_PACKAGES + إخفاء الشريط الأخضر العلوي + كل تحديثات تصميم السايبر الفرعوني (v3.8.0) ومميزات v3.7.0!"
 }
