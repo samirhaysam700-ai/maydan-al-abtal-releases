@@ -1,7 +1,7 @@
 {
-  "version_code": 51,
-  "version_name": "4.0.1",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.0.1.apk",
-  "size": 57403070,
-  "notes": "الرجوع لشخصيات سمير ووردة الأصلية مع الحفاظ على الإضاءة السينمائية (ACES + HDR Glow/Bloom + ضباب + Rim Light + 2x MSAA) وتصميم قوائم الباتل رويال الجديدة والتحديث المباشر من المتصفح!"
+  "version_code": 52,
+  "version_name": "4.0.2",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.0.2.apk",
+  "size": 57403146,
+  "notes": "إصلاح خروج اللعبة عند تشغيل المايك بالكامل (إيقاف تعارض المايك المزدوج + إزالة استدعاءات AudioEffect JNI غير المستقرة + دعم 16/48/44.1/8kHz وحماية كاملة ضد أي كراش)!"
 }
