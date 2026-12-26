@@ -1,7 +1,7 @@
 {
-  "version_code": 53,
-  "version_name": "4.1.0",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.1.0.apk",
-  "size": 60785866,
-  "notes": "تطوير ضخم لحركة سمير ووردة (56 فريم أنيميشن ناعم: مشي 8 فريمات، لكمات 4 فريمات، ركلات عالية وجانبية، اندفاع، قفز، صد، تلقّي ضربة، سقوط واحتفال) + مؤثرات ضوئية قوية في القتال (أقواس ضربات 3D متوهجة + أطياف نيون + وميض ضوء ديناميكي OmniLight3D وحلقات طاقة)!"
+  "version_code": 54,
+  "version_name": "4.2.0",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.2.0.apk",
+  "size": 57412318,
+  "notes": "الرجوع لشكل سمير ووردة الأصلي + معالجة مشكلة الضرب من بعيد (التلامس الحقيقي فقط) + بناء موديلات 3D واقعية ومفصّلة للمسدس والبندقية بالمنظار والليزر + أقواس طاقة ضوئية 3D ووميض OmniLight3D عند كل ضربة!"
 }
