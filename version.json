@@ -1,7 +1,7 @@
 {
-  "version_code": 52,
-  "version_name": "4.0.2",
-  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.0.2.apk",
-  "size": 57403146,
-  "notes": "إصلاح خروج اللعبة عند تشغيل المايك بالكامل (إيقاف تعارض المايك المزدوج + إزالة استدعاءات AudioEffect JNI غير المستقرة + دعم 16/48/44.1/8kHz وحماية كاملة ضد أي كراش)!"
+  "version_code": 53,
+  "version_name": "4.1.0",
+  "apk_url": "https://github.com/samirhaysam700-ai/maydan-al-abtal-releases/releases/download/latest/maydan-al-abtal-v4.1.0.apk",
+  "size": 60785866,
+  "notes": "تطوير ضخم لحركة سمير ووردة (56 فريم أنيميشن ناعم: مشي 8 فريمات، لكمات 4 فريمات، ركلات عالية وجانبية، اندفاع، قفز، صد، تلقّي ضربة، سقوط واحتفال) + مؤثرات ضوئية قوية في القتال (أقواس ضربات 3D متوهجة + أطياف نيون + وميض ضوء ديناميكي OmniLight3D وحلقات طاقة)!"
 }
